@@ -64,7 +64,7 @@ and get the same output as before.
 Or try a different file as input.
 
 ```
-$bash middle.sh pentane.pdb
+$ bash middle.sh pentane.pdb
 ```
 (OUTPUT)
 
