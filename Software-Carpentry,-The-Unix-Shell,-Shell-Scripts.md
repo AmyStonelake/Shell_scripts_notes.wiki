@@ -83,6 +83,13 @@ Make these changes.
 ```
 head -n "$2" "$1" | tail -n "$3"
 ```
+
+and run it like this.
+
+```
+$ bash middle.sh pentane.pdb 15 5
+```
+
 What is this script doing? (ask the class)
 
 Let's add some comments to the script to explain its' behavior.
