@@ -1,10 +1,10 @@
 [https://swcarpentry.github.io/shell-novice/06-script/index.html](https://swcarpentry.github.io/shell-novice/06-script/index.html)
 
-Questions
+**Questions**
 
 How can I save and re-use commands?
 
-Objectives
+**Objectives**
 
 1. Write a shell script that runs a command or series of commands for a fixed set of files.
 
