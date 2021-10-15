@@ -20,7 +20,7 @@ Start here:
 We are going to create a shell script (middle.sh) with the "nano" editor.
 
 ```
-nano middle.sh
+$ nano middle.sh
 ```
 
 Now we're going to add some content. This grabs the last 5 lines from the first 15 lines of the file "octane.pdb".
