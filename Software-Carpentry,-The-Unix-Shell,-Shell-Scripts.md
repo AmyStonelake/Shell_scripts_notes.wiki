@@ -54,7 +54,7 @@ head -n 15 "$1" | tail -n 5
 Now we can run the script like this:
 
 ```
-$bash middle.sh octane.pdb
+$ bash middle.sh octane.pdb
 ```
 
 (OUTPUT)
