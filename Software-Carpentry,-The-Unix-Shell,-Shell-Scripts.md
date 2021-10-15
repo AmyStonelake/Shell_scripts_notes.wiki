@@ -177,7 +177,7 @@ Output
 
 1. $@ refers to all of a shell script’s command-line arguments.
 
-1. , , etc., refer to the first command-line argument, the second command-line argument, etc.
+1. "$1", "$2", etc., refer to the first command-line argument, the second command-line argument, etc.
 
 1. Place variables in quotes if the values might have spaces in them.
 
