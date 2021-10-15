@@ -112,6 +112,7 @@ We'll create a new script using the special variable "$@" to capture all the fil
 ```
 $ nano sorted.sh
 ```
+Here's the content. 
 
 ```
 # Sort files by their length.
@@ -128,6 +129,7 @@ $ bash sorted.sh *.pdb ../creatures/*.dat
 So we are sorting all the ".pdb" files, and going up one directory (..), then into the creatures directory, and sorting all the "*.dat" files just like we did with the ".pdb" files. 
 
 Output
+
 ```
 9 methane.pdb
 12 ethane.pdb
