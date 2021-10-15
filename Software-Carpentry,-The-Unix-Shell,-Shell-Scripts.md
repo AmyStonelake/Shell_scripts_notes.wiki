@@ -153,11 +153,35 @@ Output
 596 total
 ```
 
+**First Exercise: List Unique Species**
 
 
 
+**Second Exercise: Why Record Commands in the History Before Running Them?**
 
+**Nelle's Pipeline: Creating a Script***
 
+**Third Exercise: Variables in Shell Scripts**
+
+**Fourth Exercise: Find the Longest File with a Given Extension**
+
+**Fifth Exercise: Script Reading Comprehension**
+
+**Sixth Exercise: Debugging Scripts**
+
+**Key Points**
+
+1. Save commands in files (usually called shell scripts) for re-use.
+
+1. bash [filename] runs the commands saved in a file.
+
+1. $@ refers to all of a shell script’s command-line arguments.
+
+1. , , etc., refer to the first command-line argument, the second command-line argument, etc.
+
+1. Place variables in quotes if the values might have spaces in them.
+
+1. Letting users decide what files to process is more flexible and more consistent with built-in Unix commands.
 
 
 
