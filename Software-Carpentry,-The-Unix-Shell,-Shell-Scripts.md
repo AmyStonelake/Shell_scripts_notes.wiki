@@ -66,3 +66,29 @@ $bash middle.sh pentane.pdb
 
 In case the file name happens to contain any spaces. 
 
+Now we are going to modify the "middle.sh" script to add more special variables for taking input from the command line.
+
+```
+$nano middle.sh
+```
+
+Make these changes.
+
+```
+head -n "$2" "$1" | tail -n "$3"
+```
+
+Let's add some comments to the script to explain its' behavior.
+
+```
+$nano middle.sh
+```
+# Select lines from the middle of a file.
+# Usage: bash middle.sh filename end_line num_lines
+head -n "$2" "$1" | tail -n "$3"
+```
+
+
+
+
+
