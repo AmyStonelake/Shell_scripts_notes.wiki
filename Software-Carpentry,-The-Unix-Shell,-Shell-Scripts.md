@@ -159,7 +159,7 @@ Output
 
 **Second Exercise: Why Record Commands in the History Before Running Them?**
 
-**Nelle's Pipeline: Creating a Script***
+**Nelle's Pipeline: Creating a Script**
 
 **Third Exercise: Variables in Shell Scripts**
 
