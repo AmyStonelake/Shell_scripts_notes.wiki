@@ -18,6 +18,7 @@ Start here:
 /home/username/Desktop/shell-lesson-data/molecules
 
 We are going to create a shell script (middle.sh) with the "nano" editor.
+
 ```
 nano middle.sh
 ```
@@ -34,12 +35,14 @@ Now we're going to run the script.
 $ bash middle.sh
 ```
 
+(OUTPUT)
+
 **Note about editor programs:** Be sure to use a plain text editor, like nano (Unix) , TextEdit (MacOS) or Notepad (Windows PC) to create text files that you will want to run in a Unix system. Programs like MS Word add extra formatting and characters that will cause problems in a Unix environment. 
 
 Now we're going to modify "middle.sh" to take input from the command line by adding a variable "$1".
 
 ```
-$nano middle.sh
+$ nano middle.sh
 ```
 
 Replace "octane.pdb" with the special variable "$1". 
@@ -54,6 +57,8 @@ Now we can run the script like this:
 $bash middle.sh octane.pdb
 ```
 
+(OUTPUT)
+
 and get the same output as before.
 
 Or try a different file as input.
@@ -61,6 +66,7 @@ Or try a different file as input.
 ```
 $bash middle.sh pentane.pdb
 ```
+(OUTPUT)
 
 **Why do we use double-quotes around arguments?**
 
@@ -69,7 +75,7 @@ In case the file name happens to contain any spaces.
 Now we are going to modify the "middle.sh" script to add more special variables for taking input from the command line.
 
 ```
-$nano middle.sh
+$ nano middle.sh
 ```
 
 Make these changes.
@@ -81,12 +87,64 @@ head -n "$2" "$1" | tail -n "$3"
 Let's add some comments to the script to explain its' behavior.
 
 ```
-$nano middle.sh
+$ nano middle.sh
 ```
 # Select lines from the middle of a file.
 # Usage: bash middle.sh filename end_line num_lines
 head -n "$2" "$1" | tail -n "$3"
 ```
+
+Comments start with the pound sign "#" (or hash tag for the kids). They are not read when the program is run.
+
+(OUTPUT)
+
+**We will create a new script to process many files.** 
+
+Type this at the command line. It is doing a word count of all ".pdb" files and sorting them by the number of lines. 
+
+```
+$ wc -l *.pdb | sort -n
+```
+
+We'll create a new script using the special variable "$@" to capture all the file names that are input.
+
+```
+$ nano sorted.sh
+```
+
+```
+# Sort files by their length.
+# Usage: bash sorted.sh one_or_more_filenames
+wc -l "$@" | sort -n
+```
+
+Now run the "sorted.sh" script at the command line.
+
+```
+$ bash sorted.sh *.pdb ../creatures/*.dat
+```
+
+So we are sorting all the ".pdb" files, and going up one directory (..), then into the creatures directory, and sorting all the "*.dat" files just like we did with the ".pdb" files. 
+
+Output
+```
+9 methane.pdb
+12 ethane.pdb
+15 propane.pdb
+20 cubane.pdb
+21 pentane.pdb
+30 octane.pdb
+163 ../creatures/basilisk.dat
+163 ../creatures/minotaur.dat
+163 ../creatures/unicorn.dat
+596 total
+```
+
+
+
+
+
+
 
 
 
