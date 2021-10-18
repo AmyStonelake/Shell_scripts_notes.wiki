@@ -14,8 +14,7 @@ How can I save and re-use commands?
 
 1. Create pipelines that include shell scripts you, and others, have written.
 
-Start here:
-/home/username/Desktop/shell-lesson-data/molecules
+**Start here:/home/username/Desktop/shell-lesson-data/molecules**
 
 We are going to create a shell script (middle.sh) with the "nano" editor.
 
@@ -25,9 +24,9 @@ $ nano middle.sh
 
 Now we're going to add some content. This grabs the last 5 lines from the first 15 lines of the file "octane.pdb".
 
-```
-head -n 15 octane.pdb | tail -n 5
-```
+
+_head -n 15 octane.pdb | tail -n 5_
+
 
 Now we're going to run the script.
 
