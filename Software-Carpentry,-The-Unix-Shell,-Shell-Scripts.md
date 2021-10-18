@@ -22,12 +22,12 @@ We are going to create a shell script (middle.sh) with the "nano" editor.
 $ nano middle.sh
 ```
 
-Now we're going to add some content. This grabs the last 5 lines from the first 15 lines of the file "octane.pdb".
+Now we're going to add some content. Type this into the "nano" window you've opened up.
 
 
 _head -n 15 octane.pdb | tail -n 5_
 
-
+This grabs the last 5 lines from the first 15 lines of the file "octane.pdb".
 Now we're going to run the script.
 
 ```
@@ -35,6 +35,8 @@ $ bash middle.sh
 ```
 
 (OUTPUT)
+
+How can we determine if we've produced the correct output? (look at the first 15 lines of octane.pdb)
 
 **Note about editor programs:** Be sure to use a plain text editor, like nano (Unix) , TextEdit (MacOS) or Notepad (Windows PC) to create text files that you will want to run in a Unix system. Programs like MS Word add extra formatting and characters that will cause problems in a Unix environment. 
 
@@ -46,9 +48,9 @@ $ nano middle.sh
 
 Replace "octane.pdb" with the special variable "$1". 
 
-```
-head -n 15 "$1" | tail -n 5
-```
+
+_head -n 15 "" | tail -n 5_
+
 
 Now we can run the script like this:
 
@@ -79,9 +81,9 @@ $ nano middle.sh
 
 Make these changes.
 
-```
-head -n "$2" "$1" | tail -n "$3"
-```
+
+_head -n "$2" "$1" | tail -n "$3"_
+
 
 and run it like this.
 
