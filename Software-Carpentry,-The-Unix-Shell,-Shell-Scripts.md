@@ -24,8 +24,9 @@ $ nano middle.sh
 
 Now we're going to add some content. Type this into the "nano" window you've opened up.
 
-
-_head -n 15 octane.pdb | tail -n 5_
+```
+head -n 15 octane.pdb | tail -n 5
+```
 
 This grabs the last 5 lines from the first 15 lines of the file "octane.pdb".
 Now we're going to run the script.
@@ -48,9 +49,9 @@ $ nano middle.sh
 
 Replace "octane.pdb" with the special variable "$1". 
 
-
-_head -n 15 "" | tail -n 5_
-
+```
+head -n 15 "$1" | tail -n 5
+```
 
 Now we can run the script like this:
 
