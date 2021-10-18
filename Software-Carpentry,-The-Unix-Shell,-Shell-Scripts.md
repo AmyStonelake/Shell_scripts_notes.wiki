@@ -82,8 +82,9 @@ $ nano middle.sh
 
 Make these changes.
 
-
-_head -n "$2" "$1" | tail -n "$3"_
+```
+head -n "$2" "$1" | tail -n "$3"
+```
 
 
 and run it like this.
