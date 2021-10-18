@@ -158,7 +158,7 @@ Output
 
 **First Exercise: List Unique Species**
 
-
+(hint: you will need to use a "for" loop in your shell script)
 
 **Second Exercise: Why Record Commands in the History Before Running Them?**
 
