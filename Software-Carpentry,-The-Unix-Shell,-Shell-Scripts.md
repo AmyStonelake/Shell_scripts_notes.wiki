@@ -102,15 +102,15 @@ $ bash middle.sh pentane.pdb 15 5
 
 What is this script doing? (ask the class) Explain what each part of the command line means.
 
-bash
+bash (name of shell)
 
-middle.sh
+middle.sh (name of shell script)
 
-pentane.pdb
+pentane.pdb (name of input file)
 
-15
+15 (number of lines to the head command)
 
-5
+5 (number of lines to view)
 
 Let's add some comments to the script to explain its' behavior.
 
