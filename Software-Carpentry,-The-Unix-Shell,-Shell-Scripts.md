@@ -158,7 +158,37 @@ Output
 
 **First Exercise: List Unique Species**
 
-(hint: you will need to use a "for" loop in your shell script)
+1. To loop over all the files, we'll need a "for" loop.
+
+```
+for file in filename
+do
+something
+done
+```
+
+2. To take in all values at the command line, use "$@".
+
+```
+for file in "$@"
+```
+
+3. To produce the unique species in "animals.txt". 
+
+```
+cut -d, -f 2 $file | sort | uniq
+```
+
+4. The "echo" statement is optional.
+
+```
+for file in $@
+do
+	echo "Unique species in $file:"
+	# Extract species names
+	cut -d , -f 2 $file | sort | uniq
+done
+```
 
 **Second Exercise: Why Record Commands in the History Before Running Them?**
 
