@@ -29,7 +29,9 @@ head -n 15 octane.pdb | tail -n 5
 ```
 
 This grabs the last 5 lines from the first 15 lines of the file "octane.pdb".
-Now we're going to run the script.
+Now we're going to run the script. 
+
+We type "bash" on the command line, since we are "asking" the shell to execute the commands in the shell script (middle.sh). Since we are using the bash shell, we type "bash". 
 
 ```
 $ bash middle.sh
@@ -41,7 +43,8 @@ How can we determine if we've produced the correct output? (look at the first 15
 
 **Note about editor programs:** Be sure to use a plain text editor, like nano (Unix) , TextEdit (MacOS) or Notepad (Windows PC) to create text files that you will want to run in a Unix system. Programs like MS Word add extra formatting and characters that will cause problems in a Unix environment. 
 
-Now we're going to modify "middle.sh" to take input from the command line by adding a variable "$1".
+
+Now we're going to modify "middle.sh" to take input from the command line by adding a variable "$1". Now we can run the script on any file that we specify at the command line, it is not "hard-coded" into the script. 
 
 ```
 $ nano middle.sh
@@ -93,14 +96,16 @@ and run it like this.
 $ bash middle.sh pentane.pdb 15 5
 ```
 
-What is this script doing? (ask the class)
+(OUTPUT)
+
+What is this script doing? (ask the class) Explain what each part of the command line means.
 
 Let's add some comments to the script to explain its' behavior.
 
 ```
 $ nano middle.sh
 ```
-Add this.
+Add the following comment lines to the script.
 
 ```
 # Select lines from the middle of a file.
@@ -108,7 +113,15 @@ Add this.
 head -n "$2" "$1" | tail -n "$3"
 ```
 
-Comments start with the pound sign "#" (or hash tag for the kids). They are not read when the program is run.
+Comments start with the pound sign "#" (or hash tag for the kids). They are not read when the program is run. The first comment line tells what the shell script is doing. The second comment line tells how the command is used.
+
+```
+bash (shell name)
+name of shell script (middle.sh)
+filename (filename)
+end_line (how many lines are going to the head command)
+num_lines (how many lines do we want to see?)
+```
 
 (OUTPUT)
 
@@ -125,7 +138,7 @@ We'll create a new script using the special variable "$@" to capture all the fil
 ```
 $ nano sorted.sh
 ```
-Here's the content. 
+Here's the content. The first comment line describes what the script is doing. The second comment line shows how to use the command (usage) - what to type at the command line. 
 
 ```
 # Sort files by their length.
@@ -141,7 +154,7 @@ $ bash sorted.sh *.pdb ../creatures/*.dat
 
 So we are sorting all the ".pdb" files, and going up one directory (..), then into the creatures directory, and sorting all the "*.dat" files just like we did with the ".pdb" files. 
 
-Output
+Here is the output. 
 
 ```
 9 methane.pdb
@@ -188,6 +201,14 @@ do
 	# Extract species names
 	cut -d , -f 2 $file | sort | uniq
 done
+```
+
+**The "history" command can be used to grab a series of commands that were previously run so you can create a shell script.**
+
+This example is not in the class content.
+
+```
+$ history | tail -n 5 > redo-figure-3.sh
 ```
 
 **Second Exercise: Why Record Commands in the History Before Running Them?**
