@@ -100,7 +100,7 @@ $ bash middle.sh pentane.pdb 15 5
 
 (OUTPUT)
 
-What is this script doing? (ask the class) Explain what each part of the command line means.
+What is this script doing? Explain what each part of the command line means.
 
 bash (name of shell)
 
