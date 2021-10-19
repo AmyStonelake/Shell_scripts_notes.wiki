@@ -28,7 +28,7 @@ Now we're going to add some content. Type this into the "nano" window you've ope
 head -n 15 octane.pdb | tail -n 5
 ```
 
-This grabs the last 5 lines from the first 15 lines of the file "octane.pdb".
+What is this script doing? It grabs the last 5 lines from the first 15 lines of the file "octane.pdb".
 Now we're going to run the script. 
 
 We type "bash" on the command line, since we are "asking" the shell to execute the commands in the shell script (middle.sh). Since we are using the bash shell, we type "bash". 
