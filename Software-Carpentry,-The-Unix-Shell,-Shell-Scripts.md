@@ -110,7 +110,7 @@ pentane.pdb (name of input file)
 
 15 (number of lines to the head command)
 
-5 (number of lines to view)
+5 (number of lines to the tail command - output)
 
 Let's add some comments to the script to explain its' behavior.
 
