@@ -46,6 +46,8 @@ How can we determine if we've produced the correct output? (look at the first 15
 
 Now we're going to modify "middle.sh" to take input from the command line by adding a variable "$1". Now we can run the script on any file that we specify at the command line, it is not "hard-coded" into the script. 
 
+The previous script will only work on the "octane.pdb" file since it is "hard-coded" into the script. This is not very flexible. What if we want to use the script on other files? Here we will modify the script to take in value(s) from the command line. 
+
 ```
 $ nano middle.sh
 ```
@@ -100,6 +102,16 @@ $ bash middle.sh pentane.pdb 15 5
 
 What is this script doing? (ask the class) Explain what each part of the command line means.
 
+bash
+
+middle.sh
+
+pentane.pdb
+
+15
+
+5
+
 Let's add some comments to the script to explain its' behavior.
 
 ```
@@ -113,7 +125,7 @@ Add the following comment lines to the script.
 head -n "$2" "$1" | tail -n "$3"
 ```
 
-Comments start with the pound sign "#" (or hash tag for the kids). They are not read when the program is run. The first comment line tells what the shell script is doing. The second comment line tells how the command is used.
+Comments start with the pound sign "#" (or hash tag for the kids). They are not read when the program is run. The first comment line tells what the shell script is doing. The second comment line tells how the command is used. Here is what each part of the command line is doing. 
 
 ```
 bash (shell name)
