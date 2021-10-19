@@ -125,11 +125,12 @@ Add the following comment lines to the script.
 head -n "$2" "$1" | tail -n "$3"
 ```
 
-Comments start with the pound sign "#" (or hash tag for the kids). They are not read when the program is run. The first comment line tells what the shell script is doing. The second comment line tells how the command is used. Here is what each part of the command line is doing. 
+Comments start with the pound sign "#" (or hash tag for the kids). They are not read when the program is run. The first comment line tells what the shell script is doing. The second comment line (**Usage**) tells how the command is used. Here is what each part of the script is doing.  
 
+Here is the usage.
 ```
 bash (shell name)
-name of shell script (middle.sh)
+middle.sh (shell script name)
 filename (filename)
 end_line (how many lines are going to the head command)
 num_lines (how many lines do we want to see?)
